@@ -1,375 +1,326 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pol Casiñol Expósito — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio y CV personal de Pol Casiñol Expósito. Estudiante de ASIX con experiencia en sistemas, soporte informático, redes y desarrollo web.">
+  <title>Pol Casiñol — Informática & Sistemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="noise"></div>
 
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <span class="nav-logo">PCE<span class="dot">.</span></span>
-      <ul class="nav-links">
-        <li><a href="#sobre">Sobre mí</a></li>
-        <li><a href="#conocimientos">Skills</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#timeline">Timeline</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-      <button class="burger" id="burger" aria-label="Menú">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-    <div class="nav-mobile" id="navMobile">
-      <a href="#sobre">Sobre mí</a>
-      <a href="#conocimientos">Skills</a>
+  <header class="navbar">
+    <a class="brand" href="#inicio">PC<span>.</span></a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#timeline">Mi recorrido</a>
+      <a href="#experiencia">Experiencia</a>
       <a href="#proyectos">Proyectos</a>
-      <a href="#timeline">Timeline</a>
       <a href="#contacto">Contacto</a>
-    </div>
-  </nav>
+    </nav>
+    <a class="nav-cv" href="#" onclick="window.print(); return false;">Descargar CV <span>↗</span></a>
+  </header>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-bg">
-      <div class="hero-grid"></div>
-      <div class="hero-glow glow-blue"></div>
-      <div class="hero-glow glow-purple"></div>
-    </div>
-    <div class="hero-content reveal">
-      <p class="hero-pre">Hola, soy</p>
-      <h1 class="hero-name">Pol Casiñol<br /><span>Expósito</span></h1>
-      <p class="hero-sub">Estudiante de informática especializado en<br />sistemas, redes y desarrollo web</p>
-      <div class="hero-actions">
-        <a href="#proyectos" class="btn-primary">Ver proyectos <i class="fa-solid fa-arrow-right"></i></a>
-        <a href="#contacto" class="btn-ghost">Contactar</a>
-      </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- SOBRE MÍ -->
-  <section id="sobre" class="section">
-    <div class="container">
-      <div class="section-label reveal">Sobre mí</div>
-      <div class="sobre-grid">
-        <div class="sobre-text reveal">
-          <h2>Técnico IT.<br />Siempre aprendiendo.</h2>
-          <p>Estudiante de informática con especial interés en redes, sistemas y domótica. Persona responsable, con ganas de aprender y con experiencia real en entornos IT.</p>
-          <p>Busco una oportunidad laboral para este verano donde seguir creciendo profesionalmente.</p>
-          <div class="sobre-stats">
-            <div class="stat">
-              <span class="stat-num">3+</span>
-              <span class="stat-label">Empresas IT</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">2</span>
-              <span class="stat-label">Proyectos web</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">5</span>
-              <span class="stat-label">Áreas técnicas</span>
-            </div>
-          </div>
-        </div>
-        <div class="sobre-card reveal">
-          <div class="sobre-avatar">
-            <i class="fa-solid fa-user-tie"></i>
-          </div>
-          <div class="sobre-chips">
-            <span class="chip chip-blue"><i class="fa-solid fa-graduation-cap"></i> DAW — Actualidad</span>
-            <span class="chip chip-purple"><i class="fa-solid fa-briefcase"></i> Tier 1 Technology</span>
-            <span class="chip chip-neutral"><i class="fa-solid fa-map-marker-alt"></i> Cataluña, España</span>
-          </div>
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> Actualmente estudiando ASIX · Olot</div>
+        <h1>Hola, soy<br><span>Pol Casiñol.</span></h1>
+        <p class="hero-role">Informática · Sistemas · Desarrollo web</p>
+        <p class="hero-text">Me gusta entender cómo funcionan las cosas, pero sobre todo, conseguir que funcionen.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#proyectos">Ver proyectos <span>↓</span></a>
+          <a class="btn secondary" href="#contacto">Contactar <span>↗</span></a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- CONOCIMIENTOS -->
-  <section id="conocimientos" class="section section-alt">
-    <div class="container">
-      <div class="section-label reveal">Skills</div>
-      <h2 class="section-title reveal">Conocimientos técnicos</h2>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-file-word"></i></div>
-          <h3>Ofimática</h3>
-          <p>Suite Office, Google Workspace y herramientas de productividad avanzadas.</p>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
-          <h3>Hardware</h3>
-          <p>Montaje, diagnóstico y mantenimiento de equipos informáticos y periféricos.</p>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
-          <h3>Sistemas operativos</h3>
-          <p>Administración y configuración en entornos Windows y Linux.</p>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
-          <h3>Redes informáticas</h3>
-          <p>Configuración de redes, soporte en infraestructura y resolución de incidencias.</p>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
-          <h3>Seguridad informática</h3>
-          <p>Fundamentos de ciberseguridad, buenas prácticas y protección de sistemas.</p>
+      <div class="hero-photo reveal">
+        <div class="photo-glow"></div>
+        <div class="photo-frame">
+          <img src="foto-profesional.jpeg" alt="Foto profesional de Pol Casiñol">
+          <div class="photo-tag"><span></span> Vilamalla · Girona</div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROYECTOS -->
-  <section id="proyectos" class="section">
-    <div class="container">
-      <div class="section-label reveal">Proyectos</div>
-      <h2 class="section-title reveal">Trabajo real. Código real.</h2>
-      <div class="projects-grid">
-        <div class="project-card reveal">
-          <div class="project-num">01</div>
-          <div class="project-tag"><i class="fa-solid fa-taxi"></i> Cliente real</div>
-          <h3>Taxi Non Stop<br />Vilamalla</h3>
-          <p>Desarrollo de una web real para un servicio de taxi. Diseño, estructura y despliegue completo para un cliente activo.</p>
-          <div class="project-techs">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-          <a href="https://casiexpo.github.io/TAXI_NON_STOP/" target="_blank" class="project-btn">Ver proyecto <i class="fa-solid fa-external-link"></i></a>
+    <section id="sobre-mi" class="section about">
+      <div class="section-heading reveal">
+        <span class="section-number">01</span>
+        <h2>Sobre mí</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main reveal">
+          <p class="lead">Soy estudiante de <strong>Administración de Sistemas Informáticos en Red (ASIX)</strong>, con experiencia práctica en soporte informático, redes, configuración de equipos y entornos corporativos.</p>
+          <p>Mi recorrido empezó en sistemas y redes, pasó por el desarrollo web y ahora continúa de nuevo hacia la administración de sistemas. Me gusta aprender haciendo, probar soluciones y entender qué hay detrás de cada problema.</p>
+          <p>Actualmente vivo y estudio en Olot y estoy principalmente centrado en mi formación, aunque estoy abierto a oportunidades profesionales compatibles con mis estudios.</p>
         </div>
-        <div class="project-card reveal">
-          <div class="project-num">02</div>
-          <div class="project-tag"><i class="fa-solid fa-hammer"></i> Proyecto personal</div>
-          <h3>Web Empresa<br />de Herrería</h3>
-          <p>Proyecto personal simulando el sitio web corporativo de una empresa de herreros. Diseño profesional y navegación fluida.</p>
-          <div class="project-techs">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-          <a href="https://casiexpo.github.io/ACERS/" target="_blank" class="project-btn">Ver proyecto <i class="fa-solid fa-external-link"></i></a>
+        <div class="quick-facts reveal">
+          <div><span>01</span><b>Resolutivo</b><small>Busco soluciones hasta encontrar una que funcione.</small></div>
+          <div><span>02</span><b>Creativo</b><small>Me gusta crear proyectos y probar ideas nuevas.</small></div>
+          <div><span>03</span><b>Organizado</b><small>Trabajo mejor cuando tengo las cosas claras.</small></div>
+          <div><span>04</span><b>En equipo</b><small>Me adapto y disfruto trabajando con otras personas.</small></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TIMELINE -->
-  <section id="timeline" class="section section-alt">
-    <div class="container">
-      <div class="section-label reveal">Trayectoria</div>
-      <h2 class="section-title reveal">Estudiando y trabajando<br />a la vez.</h2>
-      <div class="timeline-legend reveal">
-        <span class="legend-item legend-blue"><span class="legend-dot"></span> Estudios</span>
-        <span class="legend-item legend-purple"><span class="legend-dot"></span> Experiencia</span>
+    <section id="timeline" class="section journey">
+      <div class="section-heading reveal">
+        <span class="section-number">02</span>
+        <h2>Mi recorrido</h2>
+        <p>Una línea de tiempo para ver cómo he ido combinando formación y experiencia.</p>
       </div>
-      <div class="timeline">
-        <div class="timeline-line"></div>
 
-        <!-- ESTUDIOS izquierda -->
-        <div class="tl-item tl-left reveal">
-          <div class="tl-card tl-blue">
-            <div class="tl-badge">2025 — Actualidad</div>
-            <h4><i class="fa-solid fa-graduation-cap"></i> CFGM Desarrollo de<br/>Aplicaciones Web</h4>
-            <p>Formación en programación web, bases de datos y entornos de desarrollo.</p>
-          </div>
-          <div class="tl-dot tl-dot-blue"></div>
+      <div class="timeline-wrap reveal">
+        <div class="timeline-head">
+          <div class="head-study">FORMACIÓN</div>
+          <div class="head-year">2024 — 2026</div>
+          <div class="head-work">VIDA LABORAL</div>
         </div>
 
-        <!-- EXPERIENCIA derecha -->
-        <div class="tl-item tl-right reveal">
-          <div class="tl-dot tl-dot-purple"></div>
-          <div class="tl-card tl-purple">
-            <div class="tl-badge">27/05/2025 — 31/10/2025</div>
-            <h4><i class="fa-solid fa-building"></i> Tier 1 Technology S.A.</h4>
-            <p class="tl-role">IT Technician</p>
-            <ul>
-              <li>Soporte técnico a usuarios</li>
-              <li>Resolución de incidencias</li>
-              <li>Mantenimiento de equipos</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- ESTUDIOS izquierda -->
-        <div class="tl-item tl-left reveal">
-          <div class="tl-card tl-blue">
-            <div class="tl-badge">2023 — 2025</div>
-            <h4><i class="fa-solid fa-graduation-cap"></i> CFGM Sistemas<br/>Microinformáticos y Redes</h4>
-            <p>Administración de sistemas, redes locales y soporte técnico.</p>
-          </div>
-          <div class="tl-dot tl-dot-blue"></div>
-        </div>
-
-        <!-- EXPERIENCIA derecha -->
-        <div class="tl-item tl-right reveal">
-          <div class="tl-dot tl-dot-purple"></div>
-          <div class="tl-card tl-purple">
-            <div class="tl-badge">02/01/2025 — 23/05/2025</div>
-            <h4><i class="fa-solid fa-building"></i> Transgourmet</h4>
-            <p class="tl-role">IT Support</p>
-            <ul>
-              <li>Instalación y configuración de equipos</li>
-              <li>Soporte en redes internas</li>
-              <li>Gestión de incidencias</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- EXPERIENCIA derecha -->
-        <div class="tl-item tl-right reveal">
-          <div class="tl-dot tl-dot-purple"></div>
-          <div class="tl-card tl-purple">
-            <div class="tl-badge">19/07/2024 — 31/08/2024</div>
-            <h4><i class="fa-solid fa-tools"></i> Tecnics Empordà S.L.</h4>
-            <p class="tl-role">Técnico instalador</p>
-            <ul>
-              <li>Instalación de sistemas</li>
-              <li>Trabajo con clientes</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- ESTUDIOS izquierda -->
-        <div class="tl-item tl-left reveal">
-          <div class="tl-card tl-blue">
-            <div class="tl-badge">2019 — 2023</div>
-            <h4><i class="fa-solid fa-school"></i> ESO</h4>
-            <p>Educación Secundaria Obligatoria.</p>
-          </div>
-          <div class="tl-dot tl-dot-blue"></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- IDIOMAS + CARNETS -->
-  <section id="idiomas" class="section">
-    <div class="container">
-      <div class="extras-grid">
-
-        <!-- IDIOMAS -->
-        <div class="extras-block reveal">
-          <div class="section-label">Idiomas</div>
-          <h2 class="section-title-sm">Comunicación</h2>
-          <div class="lang-list">
-            <div class="lang-item">
-              <span class="lang-flag">🇪🇸</span>
-              <div class="lang-info">
-                <span class="lang-name">Castellano</span>
-                <span class="lang-level">Nativo</span>
-              </div>
-              <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+        <div class="timeline">
+          <div class="tl-row">
+            <div class="tl-study">
+              <span class="date">2026 → ACTUALIDAD</span>
+              <h3>ASIX</h3>
+              <p>Administración de Sistemas Informáticos en Red</p>
+              <small>Olot</small>
             </div>
-            <div class="lang-item">
-              <span class="lang-flag">🏴󠁥󠁳󠁣󠁴󠁿</span>
-              <div class="lang-info">
-                <span class="lang-name">Catalán</span>
-                <span class="lang-level">Nativo</span>
-              </div>
-              <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+            <div class="tl-mid"><span class="dot active"></span><i></i></div>
+            <div class="tl-work empty"></div>
+          </div>
+
+          <div class="tl-row">
+            <div class="tl-study">
+              <span class="date">2025 — 2026</span>
+              <h3>DAW</h3>
+              <p>Desarrollo de Aplicaciones Web · 1 año cursado</p>
+              <small>Institut Cendrassos</small>
             </div>
-            <div class="lang-item">
-              <span class="lang-flag">🇬🇧</span>
-              <div class="lang-info">
-                <span class="lang-name">Inglés</span>
-                <span class="lang-level">Avanzado</span>
-              </div>
-              <div class="lang-bar"><div class="lang-fill" style="width:78%"></div></div>
+            <div class="tl-mid"><span class="dot"></span><i></i></div>
+            <div class="tl-work">
+              <span class="date">11.05.2026 — 10.09.2026</span>
+              <h3>Tier1 Technology</h3>
+              <p>Soporte y sistemas informáticos</p>
+              <small>113 días en alta</small>
+            </div>
+          </div>
+
+          <div class="tl-row">
+            <div class="tl-study">
+              <span class="date">2023 — 2025</span>
+              <h3>SMX</h3>
+              <p>Sistemas Microinformáticos y Redes</p>
+            </div>
+            <div class="tl-mid"><span class="dot"></span><i></i></div>
+            <div class="tl-work">
+              <span class="date">27.05.2025 — 31.10.2025</span>
+              <h3>Tier1 Technology</h3>
+              <p>Soporte y sistemas informáticos · 50% jornada</p>
+              <small>110 días en alta</small>
+            </div>
+          </div>
+
+          <div class="tl-row">
+            <div class="tl-study">
+              <span class="date">2024 — 2025</span>
+              <h3>Prácticas SMX</h3>
+              <p>Prácticas formativas en entorno Transgourmet</p>
+            </div>
+            <div class="tl-mid"><span class="dot"></span><i></i></div>
+            <div class="tl-work">
+              <span class="date">02.01.2025 — 23.05.2025</span>
+              <h3>Institut Cendrassos</h3>
+              <p>Alta durante las prácticas formativas</p>
+              <small>146 días en alta</small>
+            </div>
+          </div>
+
+          <div class="tl-row">
+            <div class="tl-study">
+              <span class="date">2019 — 2023</span>
+              <h3>ESO</h3>
+              <p>Educación Secundaria Obligatoria</p>
+            </div>
+            <div class="tl-mid"><span class="dot"></span></div>
+            <div class="tl-work">
+              <span class="date">19.07.2024 — 31.08.2024</span>
+              <h3>Tècnics Empordà SL</h3>
+              <p>Informática y redes · 50% jornada</p>
+              <small>22 días en alta</small>
             </div>
           </div>
         </div>
 
-        <!-- CARNETS -->
-        <div class="extras-block reveal">
-          <div class="section-label">Movilidad</div>
-          <h2 class="section-title-sm">Carnets y vehículo</h2>
-          <div class="carnets-grid">
-            <div class="carnet-card">
-              <div class="carnet-icon"><i class="fa-solid fa-motorcycle"></i></div>
-              <div class="carnet-info">
-                <span class="carnet-type">Permiso A1</span>
-                <span class="carnet-detail">Motocicleta · Vehículo propio</span>
-              </div>
-            </div>
-            <div class="carnet-card">
-              <div class="carnet-icon"><i class="fa-solid fa-car"></i></div>
-              <div class="carnet-info">
-                <span class="carnet-type">Permiso B</span>
-                <span class="carnet-detail">Automóvil · Vehículo propio</span>
-              </div>
-            </div>
-          </div>
+        <div class="timeline-note">
+          <span>↳</span>
+          <p>Mi recorrido no ha sido lineal: he ido combinando estudios y trabajo, especialmente durante SMX y después de las prácticas, manteniéndome en activo mientras continuaba formándome.</p>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACTO -->
-  <section id="contacto" class="section section-alt">
-    <div class="container">
-      <div class="section-label reveal">Contacto</div>
-      <h2 class="section-title reveal">¿Hablamos?</h2>
-      <p class="contact-sub reveal">Disponible para oportunidades laborales este verano.<br/>No dudes en escribirme por cualquier canal.</p>
-      <div class="contact-grid">
+    <section id="experiencia" class="section experience">
+      <div class="section-heading reveal">
+        <span class="section-number">03</span>
+        <h2>Experiencia</h2>
+      </div>
 
-        <a href="https://github.com/casiexpo" target="_blank" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
-          <span class="contact-label">GitHub</span>
-          <span class="contact-user">casiexpo</span>
+      <div class="experience-card reveal">
+        <div class="exp-top">
+          <div>
+            <span class="exp-label">2025 — 2026</span>
+            <h3>Tier1 Technology S.A.</h3>
+            <p>Soporte y sistemas informáticos · Entorno Transgourmet</p>
+          </div>
+          <span class="exp-badge">113 + 110 días</span>
+        </div>
+        <div class="skills-list">
+          <span>Help desk</span><span>Tickets</span><span>Switches</span><span>APs</span><span>Windows</span><span>Maquetación por red</span><span>Homologación</span><span>PDA / móviles</span><span>Correo corporativo</span>
+        </div>
+        <p class="exp-description">Resolución de incidencias y soporte a usuarios; configuración de infraestructura de red; preparación de equipos, tablets, teléfonos y PDA; maquetación por red; homologación de aplicaciones y versiones de Windows para diferentes modelos de hardware; creación de instalaciones Windows con únicamente los drivers y componentes necesarios.</p>
+      </div>
+
+      <div class="experience-card reveal">
+        <div class="exp-top">
+          <div>
+            <span class="exp-label">2025 · Prácticas</span>
+            <h3>Institut Cendrassos</h3>
+            <p>Prácticas realizadas en entorno Transgourmet</p>
+          </div>
+          <span class="exp-badge">SMX</span>
+        </div>
+        <p class="exp-description">Durante las prácticas trabajé dentro del entorno informático de Transgourmet. Posteriormente continué trabajando en el mismo entorno a través de Tier1 Technology, empresa subcontratada para los servicios informáticos.</p>
+      </div>
+
+      <div class="experience-card reveal">
+        <div class="exp-top">
+          <div>
+            <span class="exp-label">19.07.2024 — 31.08.2024</span>
+            <h3>Tècnics Empordà SL</h3>
+            <p>Informática y redes</p>
+          </div>
+          <span class="exp-badge">22 días</span>
+        </div>
+        <div class="skills-list">
+          <span>Cámaras de seguridad</span><span>Redes LAN</span><span>Access Points</span><span>Pequeñas empresas</span>
+        </div>
+        <p class="exp-description">Instalación de cámaras de seguridad, montaje y configuración de redes LAN, configuración de puntos de acceso y resolución de pequeñas instalaciones informáticas para empresas.</p>
+      </div>
+    </section>
+
+    <section class="section skills">
+      <div class="section-heading reveal">
+        <span class="section-number">04</span>
+        <h2>Habilidades</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-card"><div class="skill-top"><b>Git</b><span>8/10</span></div><div class="bar"><i style="--w:80%"></i></div></div>
+        <div class="skill-card"><div class="skill-top"><b>HTML</b><span>7/10</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+        <div class="skill-card"><div class="skill-top"><b>CSS</b><span>7/10</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+        <div class="skill-card"><div class="skill-top"><b>JavaScript</b><span>5/10</span></div><div class="bar"><i style="--w:50%"></i></div></div>
+        <div class="skill-card"><div class="skill-top"><b>C#</b><span>5/10</span></div><div class="bar"><i style="--w:50%"></i></div></div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section projects">
+      <div class="section-heading reveal">
+        <span class="section-number">05</span>
+        <h2>Proyectos</h2>
+        <p>Cosas que he creado por trabajo, aprendizaje o simplemente porque quería hacerlas.</p>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card featured reveal" href="#" aria-label="TAXIOL, proyecto en desarrollo">
+          <div class="project-meta"><span>01</span><span>EN DESARROLLO</span></div>
+          <div class="project-icon">T</div>
+          <h3>TAXIOL</h3>
+          <p>Aplicación personal para la gestión de servicios, clientes, gastos y operaciones de un negocio de taxi.</p>
+          <div class="project-tags"><span>Flutter</span><span>Dart</span><span>Proyecto personal</span></div>
+          <span class="project-arrow">↗</span>
         </a>
 
-        <a href="https://instagram.com/pol_casi" target="_blank" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
-          <span class="contact-label">Instagram</span>
-          <span class="contact-user">pol_casi</span>
+        <a class="project-card reveal" href="https://taxinonstop.cat/" target="_blank" rel="noopener">
+          <div class="project-meta"><span>02</span><span>WEB</span></div>
+          <div class="project-icon">TN</div>
+          <h3>Taxi Non Stop</h3>
+          <p>Web para un servicio familiar de taxi en Vilamalla y Figueres.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>Web</span></div>
+          <span class="project-arrow">↗</span>
         </a>
 
-        <a href="https://t.me/CasiExpo" target="_blank" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-brands fa-telegram"></i></div>
-          <span class="contact-label">Telegram</span>
-          <span class="contact-user">@CasiExpo</span>
+        <a class="project-card reveal" href="https://trials4x4.cat/" target="_blank" rel="noopener">
+          <div class="project-meta"><span>03</span><span>WEB</span></div>
+          <div class="project-icon">4×4</div>
+          <h3>Trials 4x4</h3>
+          <p>Proyecto web relacionado con una de mis grandes aficiones: el mundo del 4x4.</p>
+          <div class="project-tags"><span>Web</span><span>Diseño</span><span>4x4</span></div>
+          <span class="project-arrow">↗</span>
         </a>
 
-        <a href="https://wa.me/34689009031" target="_blank" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
-          <span class="contact-label">WhatsApp</span>
-          <span class="contact-user">689 009 031</span>
+        <a class="project-card reveal" href="https://casiexpo.github.io/barber/" target="_blank" rel="noopener">
+          <div class="project-meta"><span>04</span><span>EXPERIMENTAL</span></div>
+          <div class="project-icon">B</div>
+          <h3>Barber</h3>
+          <p>Prueba de concepto de una web para una peluquería/barbería.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div>
+          <span class="project-arrow">↗</span>
         </a>
-
-        <a href="tel:+34689009031" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
-          <span class="contact-label">Teléfono</span>
-          <span class="contact-user">689 009 031</span>
-        </a>
-
-        <a href="mailto:casiexpo10@gmail.com" class="contact-card reveal">
-          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-          <span class="contact-label">Email</span>
-          <span class="contact-user">casiexpo10@gmail.com</span>
-        </a>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
+    <section class="section interests">
+      <div class="section-heading reveal">
+        <span class="section-number">06</span>
+        <h2>Fuera de la pantalla</h2>
+      </div>
+      <div class="interest-grid reveal">
+        <div>🚙 <b>4x4</b><span>Trials y motor</span></div>
+        <div>🚁 <b>Drones</b><span>Tecnología y vuelo</span></div>
+        <div>🚵 <b>BTT</b><span>Montaña y bici</span></div>
+        <div>🎾 <b>Pádel</b><span>Deporte</span></div>
+        <div>✈️ <b>Viajar</b><span>Descubrir lugares</span></div>
+        <div>🎧 <b>Tomorrowland</b><span>Festivales y música</span></div>
+      </div>
+    </section>
+
+    <section class="section languages">
+      <div class="language-box reveal">
+        <div>
+          <span class="section-number">07</span>
+          <h2>Idiomas</h2>
+        </div>
+        <div class="language-list">
+          <div><b>Catalán</b><span>Nativo</span></div>
+          <div><b>Castellano</b><span>Nativo</span></div>
+          <div><b>Inglés</b><span>B1</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="contact-inner reveal">
+        <span class="eyebrow"><span class="pulse"></span> Disponible para oportunidades compatibles con mis estudios</span>
+        <h2>¿Hablamos?</h2>
+        <p>Actualmente estudio en Olot y estoy principalmente centrado en mi formación. También estoy abierto a trabajos a media jornada por las tardes.</p>
+        <a class="email" href="mailto:casiexpo10@gmail.com">casiexpo10@gmail.com <span>↗</span></a>
+        <div class="socials">
+          <a href="https://github.com/Casiexpo" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/pol-casi%C3%B1ol-exp%C3%B3sito-a86b1239a/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.instagram.com/pol_casi/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <div class="container footer-inner">
-      <span class="nav-logo">PCE<span class="dot">.</span></span>
-      <p>© 2025 Pol Casiñol Expósito. Hecho con <i class="fa-solid fa-heart"></i></p>
-    </div>
+    <span>© 2026 Pol Casiñol</span>
+    <span>Vilamalla · Girona</span>
+    <span>Hecho con curiosidad.</span>
   </footer>
 
-  <script src="main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
