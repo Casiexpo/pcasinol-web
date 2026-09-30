@@ -70,24 +70,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   skillEls.forEach(el => skillObserver.observe(el));
 
-  // ---------- Timeline: tooltip también con toque en móvil ----------
-  const timelineBlocks = document.querySelectorAll(".t-block:not([data-empty])");
-
-  timelineBlocks.forEach(block => {
-    block.addEventListener("click", () => {
-      const wasActive = block.classList.contains("is-active");
-      timelineBlocks.forEach(b => b.classList.remove("is-active"));
-      if (!wasActive) block.classList.add("is-active");
-    });
-  });
-
-  // Cierra el tooltip activo si se toca fuera del timeline
-  document.addEventListener("click", (e) => {
-    if (!e.target.closest(".t-block")) {
-      timelineBlocks.forEach(b => b.classList.remove("is-active"));
-    }
-  });
-
   // ---------- Resalta el enlace de navegación activo según el scroll ----------
   const sections = document.querySelectorAll("main > section[id]");
   const navAnchors = document.querySelectorAll(".nav__links a");

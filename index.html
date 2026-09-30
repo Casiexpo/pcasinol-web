@@ -98,91 +98,81 @@
   <section class="recorrido" id="recorrido">
     <div class="section__head">
       <h2>Mi recorrido</h2>
-      <p>Estudios a un lado, trabajo al otro. Así es como han ido encajando.</p>
+      <p>Estudios a la izquierda y experiencia laboral a la derecha.</p>
     </div>
 
     <div class="timeline__legend">
       <span class="legend__item legend__item--study"><i></i>Estudios</span>
-      <span class="legend__item legend__item--work"><i></i>Vida laboral</span>
+      <span class="legend__item legend__item--work"><i></i>Trabajo</span>
     </div>
 
     <div class="timeline" id="timeline">
       <div class="timeline__spine" aria-hidden="true"></div>
 
-      <!-- Cada .t-row representa una franja temporal. Los bloques se posicionan
-           a izquierda (estudios) y/o derecha (trabajo) dentro de la misma franja. -->
-
-      <div class="t-row" style="--h: 1.4">
-        <div class="t-block t-block--study t-block--current"
-             data-info="Empezando ahora en Olot. Prioridad actual: sistemas, redes y administración.">
+      <div class="t-row" style="--h: 1.2">
+        <article class="t-block t-block--study t-block--current">
           <span class="t-block__tag">Actual</span>
           <h3>ASIX</h3>
-          <p>Olot</p>
-        </div>
-        <div class="t-block t-block--work" data-empty="true"></div>
+          <p>Septiembre 2026 – Actualidad</p>
+          <p class="t-block__detail">Administración de Sistemas Informáticos en Red</p>
+        </article>
       </div>
 
-      <div class="t-row" style="--h: 1.1">
-        <div class="t-block t-block--study"
-             data-info="Un año de desarrollo web. Aprendí bastante, pero descubrí que prefería la parte de sistemas y redes.">
+      <div class="t-row t-row--summer" style="--h: 1">
+        <div class="t-block t-block--study" data-empty="true"></div>
+        <article class="t-block t-block--work">
+          <span class="t-block__tag t-block__tag--work">Verano</span>
+          <h3>TIER 1 Technology S.A.</h3>
+          <p>11/05/2026 – 10/09/2026 · 4 meses</p>
+        </article>
+      </div>
+
+      <div class="t-row" style="--h: 1.6">
+        <article class="t-block t-block--study">
           <h3>DAW</h3>
-          <p>Desarrollo de Aplicaciones Web</p>
-        </div>
-        <div class="t-block t-block--work" data-empty="true"></div>
+          <p>Septiembre 2025 – Junio 2026 · 1 año</p>
+          <p class="t-block__detail">Desarrollo de Aplicaciones Web</p>
+        </article>
       </div>
 
-      <div class="t-row" style="--h: 1.15">
+      <div class="t-row t-row--summer" style="--h: 1">
         <div class="t-block t-block--study" data-empty="true"></div>
-        <div class="t-block t-block--work"
-             data-info="Soporte informático, sistemas y redes en el entorno de Transgourmet, continuando el trabajo iniciado en las prácticas.">
-          <h3>Tier 1 Technology</h3>
-          <p>Soporte · sistemas · redes</p>
-        </div>
+        <article class="t-block t-block--work">
+          <span class="t-block__tag t-block__tag--work">Verano</span>
+          <h3>TIER 1 Technology S.A.</h3>
+          <p>27/05/2025 – 31/10/2025 · 5 meses y 4 días</p>
+        </article>
       </div>
 
-      <div class="t-row" style="--h: 1.1">
-        <div class="t-block t-block--study" data-empty="true"></div>
-        <div class="t-block t-block--work"
-             data-info="Continué en el mismo entorno tras acabar las prácticas: soporte, redes y resolución de incidencias.">
-          <h3>Tier 1 Technology</h3>
-          <p>Soporte · sistemas · redes</p>
-        </div>
-      </div>
-
-      <div class="t-row" style="--h: 2.2">
-        <div class="t-block t-block--study"
-             data-info="Grado medio. Segundo curso compaginado con prácticas por la mañana y clase por la tarde.">
+      <div class="t-row" style="--h: 2">
+        <article class="t-block t-block--study">
           <h3>SMX</h3>
-          <p>Sistemas Microinformáticos y Redes</p>
-        </div>
-        <div class="t-block t-block--work"
-             data-info="Prácticas de SMX realizadas en el entorno de Transgourmet: switches, Access Points, help desk, imágenes de Windows.">
-          <h3>Institut Cendrassos</h3>
-          <p>Prácticas</p>
-        </div>
-      </div>
-
-      <div class="t-row" style="--h: 0.6">
-        <div class="t-block t-block--study" data-empty="true"></div>
-        <div class="t-block t-block--work"
-             data-info="Montaje de cámaras, redes LAN y Access Points para pequeñas empresas.">
-          <h3>Tècnics Empordà</h3>
-          <p>Soporte y redes</p>
+          <p>Septiembre 2023 – Junio 2025 · 2 años</p>
+          <p class="t-block__detail">Sistemas Microinformáticos y Redes</p>
+        </article>
+        <div class="t-stack">
+          <article class="t-block t-block--work">
+            <h3>Institut Cendrassos</h3>
+            <p>02/01/2025 – 23/05/2025 · 4 meses y 21 días</p>
+          </article>
+          <article class="t-block t-block--work t-block--compact">
+            <span class="t-block__tag t-block__tag--work">Verano</span>
+            <h3>Tècnics Empordà SL</h3>
+            <p>19/07/2024 – 31/08/2024 · 1 mes y 13 días</p>
+          </article>
         </div>
       </div>
 
-      <div class="t-row" style="--h: 1.0">
-        <div class="t-block t-block--study"
-             data-info="Educación Secundaria Obligatoria.">
+      <div class="t-row" style="--h: 4">
+        <article class="t-block t-block--study">
           <h3>ESO</h3>
-          <p>&nbsp;</p>
-        </div>
+          <p>Septiembre 2019 – Junio 2023 · 4 años</p>
+        </article>
         <div class="t-block t-block--work" data-empty="true"></div>
       </div>
-
     </div>
 
-    <p class="timeline__hint">Pasa el cursor (o toca) sobre cada bloque para ver un poco más de contexto.</p>
+    <p class="timeline__hint">El tamaño de cada recuadro refleja la duración de la etapa.</p>
   </section>
 
   <!-- ============ SOBRE MÍ ============ -->
