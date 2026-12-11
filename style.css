@@ -120,6 +120,69 @@ main > section{
 }
 .btn--ghost:hover{ color: var(--verde); border-color: var(--verde); }
 
+/* ---------- CV language dialog ---------- */
+.cv-dialog{
+  width: min(440px, calc(100% - 32px));
+  padding: 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg-soft);
+  color: var(--text);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+.cv-dialog::backdrop{
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(5px);
+}
+.cv-dialog__head{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.cv-dialog__eyebrow{
+  color: var(--verde);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.cv-dialog h2{
+  margin-top: 4px;
+  font-size: 1.5rem;
+}
+.cv-dialog__close{
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-mid);
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+.cv-dialog__close:hover{ color: var(--verde); border-color: var(--verde); }
+.cv-dialog__description{
+  margin-top: 12px;
+  color: var(--text-mid);
+  font-size: 0.92rem;
+}
+.cv-dialog__options{
+  display: grid;
+  gap: 10px;
+  margin-top: 24px;
+}
+.cv-dialog__option{
+  justify-content: space-between;
+  width: 100%;
+}
+.cv-dialog__option span{ color: var(--verde); }
+
 /* =========================================================
    NAV
    ========================================================= */
@@ -502,46 +565,15 @@ main > section{
    ========================================================= */
 .skills__grid{
   display: grid;
-  grid-template-columns: 1.3fr 0.9fr;
-  gap: 50px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
 }
-.skill-bars{ display: grid; gap: 22px; }
-.skill__label{
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.92rem;
-  margin-bottom: 8px;
-}
-.skill__value{ color: var(--text-dim); font-family: var(--font-mono); font-size: 0.82rem; }
-.skill__track{
-  height: 8px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  overflow: hidden;
-}
-.skill__fill{
-  height: 100%;
-  width: 0%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--verde), #6FF0B0);
-  transition: width 1.1s cubic-bezier(.3,.9,.3,1);
-  position: relative;
-}
-.skill__fill::after{
-  content: "";
-  position: absolute;
-  right: 0; top: 0; bottom: 0;
-  width: 2px;
-  background: var(--rojo);
-}
-
 .skills__learning{
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 26px;
   background: var(--surface-glass);
-  align-self: start;
+  align-self: stretch;
 }
 .skills__learning h3{ font-size: 1.02rem; margin-bottom: 16px; }
 .learning__tags{ display: flex; flex-wrap: wrap; gap: 8px; }
@@ -552,7 +584,6 @@ main > section{
   border: 1px dashed var(--border-strong);
   color: var(--text-mid);
 }
-.learning__note{ margin-top: 16px; font-size: 0.82rem; color: var(--text-dim); }
 
 /* =========================================================
    PROYECTOS
@@ -725,7 +756,6 @@ main > section{
   .hero__photo{ order: -1; margin-bottom: 10px; }
   .photo-frame{ width: min(240px, 60vw); }
 
-  .skills__grid{ grid-template-columns: 1fr; }
   .extra__grid{ grid-template-columns: 1fr; }
   .proyecto-card--featured{ flex-direction: column; align-items: flex-start; }
   .proyecto-card__logo{ flex-basis: auto; width: 120px; }
@@ -754,6 +784,7 @@ main > section{
 
   main > section{ padding: 70px 20px; }
 
+  .skills__grid{ grid-template-columns: 1fr; }
   .timeline__spine{ left: 14px; }
   .t-row{
     grid-template-columns: 1fr;

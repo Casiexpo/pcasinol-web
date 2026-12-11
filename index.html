@@ -37,13 +37,32 @@
     </nav>
 
     <div class="nav__actions">
-      <a href="CV-Pol-Casinol.pdf" download class="btn btn--ghost nav__cv">Descargar CV</a>
+      <button type="button" class="btn btn--ghost nav__cv js-open-cv-picker">Descargar CV</button>
       <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
+
+<dialog class="cv-dialog" id="cvLanguageDialog" aria-labelledby="cvDialogTitle">
+  <div class="cv-dialog__head">
+    <div>
+      <p class="cv-dialog__eyebrow">Currículum</p>
+      <h2 id="cvDialogTitle">Elige el idioma</h2>
+    </div>
+    <button type="button" class="cv-dialog__close" aria-label="Cerrar selector de idioma" data-close-cv-picker>&times;</button>
+  </div>
+  <p class="cv-dialog__description">Selecciona el idioma en el que quieres descargar mi CV.</p>
+  <div class="cv-dialog__options">
+    <a class="btn btn--outline cv-dialog__option" href="CV/CV_Pol_Casiñol_Expósito_Cat.pdf" download>
+      Catalán <span aria-hidden="true">→</span>
+    </a>
+    <a class="btn btn--outline cv-dialog__option" href="CV/CV_Pol_Casiñol_Expósito_Es.pdf" download>
+      Castellano <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</dialog>
 
 <main>
 
@@ -76,7 +95,7 @@
 
         <div class="hero__cta">
           <a href="#recorrido" class="btn btn--primary">Ver mi recorrido</a>
-          <a href="CV-Pol-Casinol.pdf" download class="btn btn--outline">Descargar CV</a>
+          <button type="button" class="btn btn--outline js-open-cv-picker">Descargar CV</button>
         </div>
 
         <a href="https://github.com/Casiexpo" target="_blank" rel="noopener" class="hero__github">
@@ -307,44 +326,59 @@
   <!-- ============ SKILLS ============ -->
   <section class="skills" id="skills">
     <div class="section__head">
-      <h2>Tecnologías</h2>
-      <p>Sigo estudiando, así que esto está en constante movimiento.</p>
+      <h2>Perfil técnico</h2>
+      <p>Soporte IT, administración de sistemas y resolución de incidencias.</p>
     </div>
 
     <div class="skills__grid">
-      <div class="skill-bars">
-        <div class="skill" data-level="70">
-          <div class="skill__label"><span>HTML</span><span class="skill__value">7/10</span></div>
-          <div class="skill__track"><div class="skill__fill"></div></div>
-        </div>
-        <div class="skill" data-level="70">
-          <div class="skill__label"><span>CSS</span><span class="skill__value">7/10</span></div>
-          <div class="skill__track"><div class="skill__fill"></div></div>
-        </div>
-        <div class="skill" data-level="50">
-          <div class="skill__label"><span>JavaScript</span><span class="skill__value">5/10</span></div>
-          <div class="skill__track"><div class="skill__fill"></div></div>
-        </div>
-        <div class="skill" data-level="80">
-          <div class="skill__label"><span>Git</span><span class="skill__value">8/10</span></div>
-          <div class="skill__track"><div class="skill__fill"></div></div>
-        </div>
-        <div class="skill" data-level="50">
-          <div class="skill__label"><span>C#</span><span class="skill__value">5/10</span></div>
-          <div class="skill__track"><div class="skill__fill"></div></div>
+      <div class="skills__learning">
+        <h3>Identidad, Directorio y Cloud</h3>
+        <div class="learning__tags">
+          <span>Active Directory (AD)</span>
+          <span>Políticas de Grupo (GPO)</span>
+          <span>Microsoft 365 / Entra ID (Azure AD)</span>
+          <span>Gestión de usuarios y permisos</span>
         </div>
       </div>
 
       <div class="skills__learning">
-        <h3>En aprendizaje con ASIX</h3>
+        <h3>Endpoint Management, MDM y Seguridad</h3>
         <div class="learning__tags">
-          <span>Administración de sistemas</span>
-          <span>Redes</span>
-          <span>Servidores</span>
-          <span>Virtualización</span>
-          <span>Linux</span>
+          <span>SCCM / MECM</span>
+          <span>MDM / SOTI MobiControl</span>
+          <span>SentinelOne</span>
+          <span>Copias de seguridad (Backups)</span>
+          <span>Seguridad informática</span>
         </div>
-        <p class="learning__note">Sin nota todavía — son cosas que estoy empezando a tocar ahora en el ciclo.</p>
+      </div>
+
+      <div class="skills__learning">
+        <h3>Soporte IT y Gestión de Incidencias</h3>
+        <div class="learning__tags">
+          <span>Resolución de incidencias y tickets (ITSM)</span>
+          <span>Soporte Nivel 1 y Nivel 2 (presencial y remoto)</span>
+          <span>Diagnóstico de hardware y software</span>
+          <span>Gestión de prioridades y SLA</span>
+          <span>Documentación de incidencias</span>
+          <span>Trabajo en equipo</span>
+        </div>
+      </div>
+
+      <div class="skills__learning">
+        <h3>Sistemas, Redes, Acceso Remoto y Código</h3>
+        <div class="learning__tags">
+          <span>Windows Server</span>
+          <span>Windows 10/11 y Linux</span>
+          <span>Virtualización (VMware / Hyper-V)</span>
+          <span>Redes TCP/IP</span>
+          <span>DNS, DHCP y VPN</span>
+          <span>AnyDesk, TeamViewer y RDP</span>
+          <span>PowerShell</span>
+          <span>Python</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>C#</span>
+        </div>
       </div>
     </div>
   </section>
